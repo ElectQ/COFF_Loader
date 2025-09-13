@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "stdint.h": "c",
+        "beacon_compatibility.h": "c",
+        "cstdlib": "c"
+    }
+}
